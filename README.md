@@ -1,9 +1,9 @@
-# MAU Cafeteria Menu & Feedback Management System
+MAU Cafeteria Menu & Feedback Management System
 
-## Mekdela Amba University
-**College of Computing and Informatics**
+Mekdela Amba University
+College of Computing and Informatics**
 
-## 1. Project Overview
+1. Project Overview
 
 The MAU Cafeteria Menu and Feedback Management System is a web-based application designed for Mekdela Amba University to improve cafeteria service management.
 
@@ -11,13 +11,13 @@ Currently, cafeteria menu updates and student feedback are handled manually, mak
 
 The system also aims to improve student identification and meal verification to reduce university ID misuse.
 
-## 2. Project Objectives
+2. Project Objectives
 
-### General Objective
+ General Objective
 
 To design and implement a digital cafeteria menu and feedback system that enhances service quality, communication, and student participation at Mekdela Amba University.
 
-### Specific Objectives
+Specific Objectives
 
 - Develop a student registration system linked with university ID and personal photo.
 - Provide daily cafeteria menu management.
@@ -29,9 +29,9 @@ To design and implement a digital cafeteria menu and feedback system that enhanc
 - Provide notifications about university events.
 - Store cafeteria-related information in a centralized database.
 
-## 3. Main Features
+ 3. Main Features
 
-### Student Module
+Student Module
 - Student registration using university ID.
 - Personal photo upload.
 - Student login.
@@ -40,7 +40,7 @@ To design and implement a digital cafeteria menu and feedback system that enhanc
 - Submit ratings and written feedback.
 - Receive university event notifications.
 
-### Administrator Module
+Administrator Module
 - Secure administrator login.
 - Add new cafeteria menu items.
 - Update existing menu information.
@@ -49,44 +49,44 @@ To design and implement a digital cafeteria menu and feedback system that enhanc
 - Respond to student comments.
 - Manage menu and event updates.
 
-### Cafeteria Staff Module
+ Cafeteria Staff Module
 - View cafeteria menu information.
 - Access student feedback history.
 - Review student opinions.
 - Monitor cafeteria service quality.
 
-### Student Identification and Meal Verification
+ Student Identification and Meal Verification
 - Verify student identity using university ID.
 - Prevent repeated use of the same ID during the same meal period.
 - Provide audio-visual confirmation of meal verification.
 - Reduce unauthorized use of student identification.
 
-### Feedback Management
+ Feedback Management
 - Allow students to submit ratings.
 - Collect written comments.
 - Support anonymous feedback.
 - Help cafeteria administration understand student opinions.
 
-## 4. Target Beneficiaries
+ 4. Target Beneficiaries
 
 The main beneficiaries of the proposed system are:
 
-**Students**
+Students
 - Access updated cafeteria menu information.
 - Submit ratings and feedback.
 - Receive university event notifications.
 
-**University Administration**
+University Administration
 - Monitor cafeteria performance.
 - Review organized feedback.
 - Improve decision-making and service delivery.
 
-**Cafeteria Staff**
+Cafeteria Staff
 - Review student feedback.
 - Understand student satisfaction.
 - Improve food preparation and service quality.
 
-## 5. Functional Requirements
+ 5. Functional Requirements
 
 The system is intended to provide the following functional requirements:
 
@@ -100,21 +100,21 @@ The system is intended to provide the following functional requirements:
 - Cafeteria staff can view menus and feedback history.
 - The system stores student, menu, and feedback information in the database.
 
-## 6. Non-Functional Requirements
+ 6. Non-Functional Requirements
 
-**Performance:** The system should load pages efficiently and respond quickly.
+Performance:The system should load pages efficiently and respond quickly.
 
-**Security:** The system should protect student accounts, identification information, and uploaded photos.
+Security:The system should protect student accounts, identification information, and uploaded photos.
 
-**Usability:** The interface should be simple and easy to navigate.
+Usability: The interface should be simple and easy to navigate.
 
-**Reliability:** The system should be available during cafeteria operating hours.
+Reliability:The system should be available during cafeteria operating hours.
 
-**Privacy:** Student feedback information should be protected.
+Privacy: Student feedback information should be protected.
 
-**Compatibility:** The application should support modern web browsers and devices.
+Compatibility:The application should support modern web browsers and devices.
 
-## 7. Technologies Used
+7. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -126,7 +126,7 @@ The system is intended to provide the following functional requirements:
 | Visual Studio Code | Development environment |
 | Git & GitHub | Version control |
 
-## 8. Project Structure
+ 8. Project Structure
 
 ```text
 MAU-Cafeteria-Menu-and-Feedback/
@@ -149,9 +149,9 @@ MAU-Cafeteria-Menu-and-Feedback/
 └── README.md
 ```
 
-## 9. Installation and Setup
+ 9. Installation and Setup
 
-### Prerequisites
+ Prerequisites
 
 Make sure you have installed:
 
@@ -161,7 +161,7 @@ Make sure you have installed:
 - Git
 - Visual Studio Code
 
-### Step 1: Clone the Repository
+Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/fevenabebe408-bit/mau-cafteria-and-feedback.git
@@ -172,8 +172,7 @@ Navigate to the project directory:
 ```bash
 cd mau-cafteria-and-feedback
 ```
-
-### Step 2: Backend Setup
+Step 2: Backend Setup
 
 Navigate to the backend directory:
 
@@ -198,20 +197,20 @@ PORT=3001
 
 Start the backend server:
 
-**Windows PowerShell:**
+Windows PowerShell:**
 
 ```powershell
 $env:PORT=3001
 npm run dev
 ```
 
-**Linux/macOS:**
+Linux/macOS:
 
 ```bash
 PORT=3001 npm run dev
 ```
 
-### Step 3: Frontend Setup
+ Step 3: Frontend Setup
 
 Open another terminal and navigate to the frontend directory:
 
@@ -237,28 +236,28 @@ Start the frontend:
 npm start
 ```
 
-### Step 4: Run the Application
+Step 4: Run the Application
 
 Open your browser and visit:
 
-**Frontend:**
+Frontend:
 ```text
 http://localhost:3000
 ```
 
-**Backend API:**
+Backend API:
 ```text
 http://localhost:3001
 ```
 
-**Database Connection Status:**
+Database Connection Status:
 ```text
 http://localhost:3001/api/db-status
 ```
 
-## 10. Project Scope and Limitations
+10. Project Scope and Limitations
 
-### Within the Scope
+Within the Scope
 - Student registration and identification.
 - Cafeteria menu management.
 - Student feedback and ratings.
@@ -266,11 +265,11 @@ http://localhost:3001/api/db-status
 - Meal verification.
 - University event notifications.
 
-### Outside the Scope
+Outside the Scope
 - Financial transactions and online payments.
 - Off-campus meal tracking.
 
-## 11. Development Methodology
+11. Development Methodology
 
 The project follows the Software Development Life Cycle (SDLC).
 
@@ -283,7 +282,7 @@ The main development phases include:
 5. Deployment – Making the application available for use.
 6. Maintenance – Improving and updating the system.
 
-## 12. Data Collection Methods
+ 12. Data Collection Methods
 
 The project requirements were identified through:
 
@@ -293,7 +292,7 @@ The project requirements were identified through:
 - Informal student consultations.
 - Observation of cafeteria entry points and student ID-sharing practices.
 
-## 13. Project Benefits
+ 13. Project Benefits
 
 - Improves communication between students and cafeteria administration.
 - Reduces manual paperwork.
@@ -303,7 +302,7 @@ The project requirements were identified through:
 - Helps reduce unauthorized student ID usage.
 - Improves cafeteria management efficiency.
 
-## 14. Future Improvements
+ 14. Future Improvements
 
 Possible future improvements include:
 
@@ -313,17 +312,17 @@ Possible future improvements include:
 - Improved mobile accessibility.
 - Additional cafeteria management features.
 
-## 15. Developer
+15. Developer
 
-**Feven Abebe**
+Feven Abebe
 
 Software Engineering Student  
 Mekdela Amba University
 
 ---
 
-**Project:** MAU Cafeteria Menu & Feedback Management System
+Project: MAU Cafeteria Menu & Feedback Management System
 
-**Institution:** Mekdela Amba University
+Institution: Mekdela Amba University
 
-**College:** College of Computing and Informatics
+College: College of Computing and Informatics
